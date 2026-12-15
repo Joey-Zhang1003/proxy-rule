@@ -1,0 +1,124 @@
+#!name=homeport-zj
+#!desc=选中的网站走备注为 🏠住宅出口-勿选 的住宅节点
+
+[Rule]
+# Anthropic IPv6 段经住宅代理会 502，先拒掉，客户端会自动回落 IPv4
+IP-CIDR6,2607:6bc0::/48,REJECT,no-resolve
+IP-CIDR6,2607:6bc0:11::/48,REJECT,no-resolve
+
+# Claude / Anthropic
+DOMAIN-SUFFIX,claude.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,clau.de,🏠住宅出口-勿选
+DOMAIN-SUFFIX,anthropic.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudeusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudemcpcontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,modelcontextprotocol.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.app,🏠住宅出口-勿选
+DOMAIN-SUFFIX,intercomassets.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,intercom-messenger.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,us5.datadoghq.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,r.stripe.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,us.sentry.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,fcmtoken.googleapis.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudemcpclient.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net,🏠住宅出口-勿选
+DOMAIN-SUFFIX,anthropic.auth0.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,anthropic-com.ghost.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,anthropic.com.cdn.cloudflare.net,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.dev,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.site,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudeacademy.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.new,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ant.dev,🏠住宅出口-勿选
+DOMAIN-SUFFIX,anthropic.team,🏠住宅出口-勿选
+DOMAIN-SUFFIX,antspace.dev,🏠住宅出口-勿选
+DOMAIN-SUFFIX,chatbotclaude.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudepages.dev,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudestudio.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,yoti.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,statsigapi.net,🏠住宅出口-勿选
+DOMAIN-KEYWORD,anthropic,🏠住宅出口-勿选
+DOMAIN-KEYWORD,claude,🏠住宅出口-勿选
+IP-CIDR,160.79.104.0/21,🏠住宅出口-勿选,no-resolve
+IP-ASN,399358,🏠住宅出口-勿选,no-resolve
+
+# 监控 / 风控 / 验证 / 支付
+DOMAIN-SUFFIX,sentry.io,🏠住宅出口-勿选
+DOMAIN-KEYWORD,browser-intake,🏠住宅出口-勿选
+DOMAIN-SUFFIX,datadoghq.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,growthbook.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,usefathom.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,segment.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,siftscience.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,hcaptcha.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,challenges.cloudflare.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,intercom.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,intercomcdn.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,stripe.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,stripe.network,🏠住宅出口-勿选
+DOMAIN-SUFFIX,stripecdn.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,withpersona.com,🏠住宅出口-勿选
+
+# Google（含 Gmail、Google Pay）
+DOMAIN-SUFFIX,google.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googleapis.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gstatic.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googleusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gmail.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
+
+# 出口 IP 检测
+DOMAIN-SUFFIX,webshare.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ipinfo.io,🏠住宅出口-勿选
+
+# 以下自定义
+
+# Chatgpt
+DOMAIN-SUFFIX,openai.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,chatgpt.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,oaistatic.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,oaiusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,sora.com,🏠住宅出口-勿选
+
+# Muse AI
+# IPv6段经住宅代理会 502，先拒掉
+IP-CIDR6,2a03:2880::/32,REJECT,no-resolve
+# 1. Muse AI 主站
+DOMAIN-SUFFIX,muse.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,museai.com,🏠住宅出口-勿选
+DOMAIN,production.museai.com,🏠住宅出口-勿选
+# 2. Meta AI 核心服务
+DOMAIN-SUFFIX,meta.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,atmeta.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,llama.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,llamameta.net,🏠住宅出口-勿选
+# 3. Muse AI 虚拟机 / AI 推理 / WebSocket
+DOMAIN-SUFFIX,metaaivm.com,🏠住宅出口-勿选
+# 4. API / GraphQL / 身份验证
+DOMAIN-SUFFIX,hatch-api.meta.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,graph.meta.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,auth.meta.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,agent.meta.ai,🏠住宅出口-勿选
+# 5. AI 图片、视频及内容资源
+DOMAIN-SUFFIX,metaaiusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ecto1usercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ecto1.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev,🏠住宅出口-勿选
+# 6. Meta CDN / Facebook 资源
+DOMAIN-SUFFIX,fbcdn.net,🏠住宅出口-勿选
+DOMAIN,fbcdn-a.akamaihd.net,🏠住宅出口-勿选
+DOMAIN,connect.facebook.net,🏠住宅出口-勿选
+DOMAIN-SUFFIX,muse.ai.cdn.cloudflare.net,🏠住宅出口-勿选
+# 7. Meta 网络中继
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com,🏠住宅出口-勿选
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,🏠住宅出口-勿选
+# 8. Meta 登录及相关服务（可选）
+DOMAIN-SUFFIX,facebook.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,meta.com,🏠住宅出口-勿选
+# 9. IP / ASN 兜底
+IP-CIDR,157.240.0.0/16,🏠住宅出口-勿选,no-resolve
+IP-CIDR,31.13.64.0/18,🏠住宅出口-勿选,no-resolve
+IP-CIDR,57.144.0.0/16,🏠住宅出口-勿选,no-resolve
+IP-ASN,32934,🏠住宅出口-勿选,no-resolve
