@@ -104,11 +104,11 @@ DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,🏠住宅出口-勿选
 
 # PayPal - 专用住宅 IP 分流
 # 1. PayPal 主站、账户、API、支付、风控
-DOMAIN-SUFFIX,paypal.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,paypal.com,🏠住宅出口-勿选
 # 2. PayPal 其他官方域名
-DOMAIN-SUFFIX,paypal.me,🏠住宅出口-勿选
-DOMAIN-SUFFIX,paypalobjects.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,paypal.me,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,paypalobjects.com,🏠住宅出口-勿选
 # 3. PayPal 验证服务
-DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
 # 4. PayPal 相关第三方风控（按需）
-DOMAIN-SUFFIX,datadome.co,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,datadome.co,🏠住宅出口-勿选
