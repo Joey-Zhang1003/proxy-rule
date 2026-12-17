@@ -62,18 +62,18 @@ DOMAIN-SUFFIX,stripecdn.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,withpersona.com,🏠住宅出口-勿选
 
 # Google（含 Gmail、Google Pay）
-DOMAIN-SUFFIX,google.com,🏠住宅出口-勿选
-DOMAIN-SUFFIX,googleapis.com,🏠住宅出口-勿选
-DOMAIN-SUFFIX,gstatic.com,🏠住宅出口-勿选
-DOMAIN-SUFFIX,googleusercontent.com,🏠住宅出口-勿选
-DOMAIN-SUFFIX,gmail.com,🏠住宅出口-勿选
-DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,google.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,googleapis.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,gstatic.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,googleusercontent.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,gmail.com,🏠住宅出口-勿选
+# DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
 
 # 出口 IP 检测
 DOMAIN-SUFFIX,webshare.io,🏠住宅出口-勿选
 DOMAIN-SUFFIX,ipinfo.io,🏠住宅出口-勿选
 
-# 以下自定义
+# 以下自定义 谷歌注释掉
 
 # Chatgpt
 DOMAIN-SUFFIX,openai.com,🏠住宅出口-勿选
