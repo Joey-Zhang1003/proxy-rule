@@ -16,7 +16,7 @@
 
 const HOME = {
   server: "ip或域名",
-  port: 0,
+  port: 端口,
   username: "用户名",
   password: "密码",
 };
