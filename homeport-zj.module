@@ -70,7 +70,7 @@ DOMAIN-SUFFIX,withpersona.com,🏠住宅出口-勿选
 # DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
 
 # 出口 IP 检测
-# -SUFFIX,webshare.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,webshare.io,🏠住宅出口-勿选
 DOMAIN-SUFFIX,ipinfo.io,🏠住宅出口-勿选
 
 # 以下自定义 谷歌注释掉
