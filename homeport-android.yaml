@@ -15,10 +15,10 @@
 // function main(config, profileName) {，最后一行 }; 改成 }。
 
 const HOME = {
-  server: "p.webshare.io",
-  port: 80,
-  username: "pgetsvic-1",
-  password: "bvtg5r7gpmrz",
+  server: "ip或域名",
+  port: 0,
+  username: "用户名",
+  password: "密码",
 };
 
 const EXIT = "🏠住宅出口-勿选";
