@@ -36,14 +36,47 @@ proxy-providers:
     #     override:
     #         additional-prefix: '机场3-'
 
+
 proxies:
-    # 配置自己的落地节点，不要忘记设置
-    - { name: SG落地, type: vmess, server: '***.***.xyz', port: 443, cipher: auto, uuid: '***uuid***', tls: true, alterId: 0, network: ws, ws-opts: { path: '/ray/clashws', headers: {} }, dialer-proxy: 手动选择 } # 配置dialer-proxy，请求会先从“手动选择”的节点中转，再落地到“SG落地”节点
+  # SOCKS5 落地节点：通过“手动选择”的机场节点中转，再从英国住宅 IP 落地
+  - name: 英国住宅IP
+    type: socks5
+    server: 你的SOCKS5服务器地址
+    port: 你的端口
+    username: "你的用户名"
+    password: "你的密码"
+    udp: true
+    dialer-proxy: 手动选择
 
 proxy-groups:
-    - { name: 我的代理, type: select, proxies: [SG落地, 手动选择] }
-    - { name: 手动选择, type: select, use: [机场1], proxies: [自动选择] } # 如有多个机场，都配置在use里面：use: [机场1, 机场2, 机场3]
-    - { name: 自动选择, type: url-test, use: [机场1], url: 'http://www.gstatic.com/generate_204', interval: 3600 } # 如有多个机场，都配置在use里面：use: [机场1, 机场2, 机场3]
+  # 主代理组：可独立选择英国住宅 IP 落地，或直接使用机场线路
+  - name: 我的代理
+    type: select
+    proxies:
+      - 英国住宅IP
+      - 手动选择
+
+  # 手动选择：从机场订阅中手动选择中转节点
+  # 多机场配置示例：use: [机场1, 机场2, 机场3]
+  - name: 手动选择
+    type: select
+    use:
+      - 机场1
+      # - 机场2
+      # - 机场3
+    proxies:
+      - 自动选择
+
+  # 自动选择：从机场订阅中自动测速并选择延迟较低的节点
+  # 多机场配置示例：use: [机场1, 机场2, 机场3]
+  - name: 自动选择
+    type: url-test
+    use:
+      - 机场1
+      # - 机场2
+      # - 机场3
+    url: http://www.gstatic.com/generate_204
+    interval: 3600
 
 
 rule-providers:
