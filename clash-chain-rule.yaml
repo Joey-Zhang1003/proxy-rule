@@ -4,6 +4,7 @@ bind-address: '*' #指定监听所有网络接口mode: rule   # 规则模式
 log-level: info  # 日志级别
 external-controller: '127.0.0.1:9090' # 外部控制器端口
 
+
 dns:
     enable: true
     ipv6: false
@@ -15,25 +16,30 @@ dns:
     fallback: ['https://doh.dns.sb/dns-query', 'https://dns.cloudflare.com/dns-query', 'https://dns.twnic.tw/dns-query', 'tls://8.8.4.4:853']
     fallback-filter: { geoip: true, ipcidr: [240.0.0.0/4, 0.0.0.0/32] }
 
+
 proxy-providers:
-    机场1:
-        type: http
-        url: 'http://替换成你的机场订阅地址'
-        interval: 86400
-        override:
-            additional-prefix: '机场1-' # 聚合多个机场时建议设置，防止节点名称冲突
-    # 机场2:
-    #     type: http
-    #     url: 'http://替换成你的机场订阅地址'
-    #     interval: 86400
-    #     override:
-    #         additional-prefix: '机场2-'
-    # 机场3:
-    #     type: inline
-    #     payload:
-    #         - { name: '🇭🇰 香港 01', type: trojan, server: 548a3f1d.*****.cn, port: 12001, password: 123456, udp: true, sni: cdn.alibaba.com, skip-cert-verify: true }
-    #     override:
-    #         additional-prefix: '机场3-'
+  机场1:
+    type: http
+    url: 'http://替换成你的机场订阅地址'
+    interval: 86400
+    override:
+      additional-prefix: '机场1-'
+
+  # 添加第二个机场时，取消下面注释并填写订阅信息
+  # 机场2:
+  #   type: http
+  #   url: 'http://替换成你的第二个机场订阅地址'
+  #   interval: 86400
+  #   override:
+  #     additional-prefix: '机场2-'
+
+  # 添加第三个机场时，取消下面注释并填写订阅信息
+  # 机场3:
+  #   type: http
+  #   url: 'http://替换成你的第三个机场订阅地址'
+  #   interval: 86400
+  #   override:
+  #     additional-prefix: '机场3-'
 
 
 proxies:
