@@ -43,7 +43,7 @@ dns:
 proxy-providers:
   机场1:
     type: http
-    url: 'http://替换成你的机场订阅地址'
+    url: 'https://替换成你的机场订阅地址'
     interval: 86400
     override:
       additional-prefix: '机场1-'
