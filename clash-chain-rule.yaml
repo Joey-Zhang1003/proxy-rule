@@ -7,15 +7,37 @@ external-controller: '127.0.0.1:9090' # 外部控制器端口
 
 
 dns:
-    enable: true
-    ipv6: false
-    default-nameserver: [223.5.5.5, 119.29.29.29]
-    enhanced-mode: fake-ip
-    fake-ip-range: 198.18.0.1/16
-    use-hosts: true
-    nameserver: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query']
-    fallback: ['https://doh.dns.sb/dns-query', 'https://dns.cloudflare.com/dns-query', 'https://dns.twnic.tw/dns-query', 'tls://8.8.4.4:853']
-    fallback-filter: { geoip: true, ipcidr: [240.0.0.0/4, 0.0.0.0/32] }
+  enable: true
+  ipv6: true
+  use-hosts: true
+
+  # DNS 服务器地址的引导解析
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+
+  # Fake-IP 模式
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+
+  # 默认 DNS
+  nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+
+  # 海外备用 DNS
+  fallback:
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
+    - https://doh.dns.sb/dns-query
+
+  # 国内外 DNS 分流
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+      - 0.0.0.0/32
 
 
 proxy-providers:
