@@ -45,7 +45,7 @@ proxy-providers:
     type: http
     url: 'https://替换成你的机场订阅地址'
     interval: 86400
-     path: ./providers/airport.yaml
+    path: ./providers/airport.yaml
     health-check:
       enable: true
       url: http://cp.cloudflare.com/generate_204
