@@ -1,6 +1,7 @@
 mixed-port: 7890 #HTTP 和 SOCKS5 客户端都能连接
 allow-lan: true # 允许局域网连接
-bind-address: '*' #指定监听所有网络接口mode: rule   # 规则模式
+bind-address: '*' #指定监听所有网络接口
+mode: rule   # 规则模式
 log-level: info  # 日志级别
 external-controller: '127.0.0.1:9090' # 外部控制器端口
 
